@@ -45,7 +45,7 @@
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path fill-rule="evenodd" d="M2.75 1.5a.25.25 0 00-.25.25v12.5c0 .138.112.25.25.25h10.5a.25.25 0 00.25-.25V4.664a.25.25 0 00-.073-.177l-2.914-2.914a.25.25 0 00-.177-.073H2.75zM1 1.75C1 .784 1.784 0 2.75 0h7.586c.464 0 .909.184 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v9.586A1.75 1.75 0 0113.25 16H2.75A1.75 1.75 0 011 14.25V1.75zm7 1.5a.75.75 0 01.75.75v1.5h1.5a.75.75 0 010 1.5h-1.5v1.5a.75.75 0 01-1.5 0V7h-1.5a.75.75 0 010-1.5h1.5V4A.75.75 0 018 3.25zm-3 8a.75.75 0 01.75-.75h4.5a.75.75 0 010 1.5h-4.5a.75.75 0 01-.75-.75z"/>
                                     </svg>
-                                    149k added, 61k removed
+                                    142k added, 58.7k removed
                                 </div>
                             </section>
                             <section>
@@ -93,14 +93,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="161.84049139257965" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="161.84049139257965" y="0" width="123.16722420028923" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="285.00771559286886" y="0" width="79.52466904422668" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="364.53238463709556" y="0" width="39.26754727558585" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="403.7999319126814" y="0" width="21.19955888728639" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="424.9994907999678" y="0" width="16.862474285398374" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="441.86196508536614" y="0" width="10.23080825078635" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="452.0927733361525" y="0" width="7.907226663847476" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="161.55139929943053" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="161.55139929943053" y="0" width="122.94721330965828" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="284.4986126090888" y="0" width="79.38261588538388" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="363.8812284944727" y="0" width="39.19740452368827" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="403.07863301816093" y="0" width="21.16169058374981" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="424.2403236019108" y="0" width="16.832353220237902" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="441.0726768221487" y="0" width="10.212533184105709" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="451.2852100062544" y="0" width="8.714789993745608" height="8" fill="#00ADD8"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -147,9 +147,9 @@
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                            <path fill="#7355dd" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                            <path fill="#00ADD8" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
-                        C#
+                        Go
                     </div>
                 </div>
             </section>
